@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Ninja-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Ninja-Day
 
+![Demo GIF of Happy-Ninja-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Ninja-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Ninja-Day` is a HTML/CSS/JavaScript project.
